@@ -6,18 +6,72 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>  </h1>
+    <h1>Objetos JavaScript</h1>
+    <h2>Site de VBM</h2>
 
     <script>
         const pessoa = {
-            nome: "João",
-            idade: 30,
+            nome: "Victor Melo",
+            idade: 16,
             saudacao: function() {
                 console.log("Olá, meu nome é " + this.nome);
             }
         };
 
         pessoa.saudacao();// Chama o método saudacao do objeto pessoa
+
+        const carro = {
+            nome: "Golf tsi",
+            ano: 2014,
+            cor: "branco",
+            acelerar: function() {
+                console.log("Eu tenho um " + this.nome);
+            }
+        };
+
+        carro.acelerar();// Chama o método acelerar do objeto carro
+
+        const objeto = {
+            nome: "bola",
+            esporte: "futsal",
+            modelo: "nike",
+            driblar: function() {
+                console.log("Vou jogar futsal com minha" + this.nome);
+            }
+        };
+
+        objeto.driblar();// Chama o método driblar do objeto 
+
+        const roupa = {
+            nome: "camiseta",
+            marca: "nike",
+            modelo: "do Brasil",
+            vestir: function() {
+                console.log("Vou usar minha " + this.nome);
+            }
+        };
+
+        roupa.vestir();// Chama o método vestir do objeto roupa
+
+        const gato = {
+            nome: "Romeu",
+            idade: 10,
+            brincar: function() {
+                console.log("Meu gato se chama " + this.nome);
+            }
+        };
+
+        gato.brincar();// Chama o método brincar do animal gato
+
+        const jogo = {
+            nome: "ps5",
+            idade: 6,
+            clicar: function() {
+                console.log("Eu tenho um " + this.nome);
+            }
+        };
+
+        jogo.clicar();// Chama o método clicar do jogo ps5
 
     </script>
     
